@@ -28,7 +28,7 @@ jobs:
           pnpm install
         timeout-minutes: 10
 
-      - name: Remove large files (Cloudflare Pages limit: 25MB)
+      - name: "Remove large files (Cloudflare Pages limit: 25MB)"
         run: |
           find public -type f -size +25M -exec rm -f {} \;
           rm -f public/videos/*.mp4 2>/dev/null || true
